@@ -26,5 +26,5 @@ Main `App.tsx`file imports that list, and use `.map()`method to loop through the
 
 ### Why I used props here:
 * **Reusability:** Created 1 blueprint component (`ProductCard`). By using props, this component can receive and display completely different product details automatically.
-* **Separation of Concerns:** The `ProductCard`component's only responsibility is to take whatever object it gets through props and render it correctly
+* **Separation of Concerns:** The `ProductCard`components only responsibility is to take whatever object it gets through props and render it correctly
 * **Type Safety:** Using TypeScript interface means VS code catches errors instantly if product object is missing required property(like name or price). To prevent bugs.
